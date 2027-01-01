@@ -40,3 +40,43 @@ dart create [工程名]
   }
 ]
 ```
+
+创建新的文件或文件夹的快捷键以及一些移动光标的按键
+
+```json
+{
+  "key": "n",
+  "command": "explorer.newFile",
+  "when": "filesExplorerFocus && !inputFocus",
+},
+{
+  "key": "shift+n",
+  "command": "explorer.newFolder",
+  "when": "filesExplorerFocus && !inputFocus",
+},
+{
+    "key": "j",
+    "command": "list.focusDown",
+    "when": "filesExplorerFocus && !inputFocus"
+},
+{
+    "key": "k",
+    "command": "list.focusUp",
+    "when": "filesExplorerFocus && !inputFocus"
+},
+{
+    "key": "h",
+    "command": "list.collapse",
+    "when": "filesExplorerFocus && !inputFocus"
+},
+{
+    "key": "l",
+    "command": "list.expand",
+    "when": "filesExplorerFocus && !inputFocus"
+},
+{
+    "key": "r",
+    "command": "renameFile",
+    "when": "filesExplorerFocus && !inputFocus"
+},
+```
